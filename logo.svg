@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 联东内战 · 图标源文件（@capacitor/assets 会用它生成全部图标与启动图） -->
+  <defs>
+    <linearGradient id="ld-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3cd7a"/>
+      <stop offset="1" stop-color="#c9902a"/>
+    </linearGradient>
+    <linearGradient id="ld-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6604a"/>
+      <stop offset="1" stop-color="#a8321f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="512" cy="512" r="410" fill="none" stroke="url(#ld-gold)" stroke-width="31"/>
+  <circle cx="512" cy="512" r="338" fill="none" stroke="#e2a83c" stroke-opacity=".55" stroke-width="8"/>
+  <path d="M512.0 261.0L572.2 429.2L750.7 434.4L609.4 543.6L659.5 715.1L512.0 614.4L364.5 715.1L414.6 543.6L273.3 434.4L451.8 429.2Z" fill="url(#ld-gold)"/>
+  <path d="M512.0 284.7L566.5 437.0L728.2 441.8L600.2 540.6L645.6 695.9L512.0 604.7L378.4 695.9L423.8 540.6L295.8 441.8L457.5 437.0Z" fill="url(#ld-red)"/>
+  <path d="M404.5 766.9L413.4 791.6L439.6 792.4L418.9 808.5L426.2 833.7L404.5 818.9L382.8 833.7L390.1 808.5L369.4 792.4L395.6 791.6Z" fill="#f3e0b8"/>
+  <path d="M512.0 766.9L520.9 791.6L547.1 792.4L526.4 808.5L533.7 833.7L512.0 818.9L490.3 833.7L497.6 808.5L476.9 792.4L503.1 791.6Z" fill="#f3e0b8"/>
+  <path d="M619.5 766.9L628.4 791.6L654.6 792.4L633.9 808.5L641.2 833.7L619.5 818.9L597.8 833.7L605.1 808.5L584.4 792.4L610.6 791.6Z" fill="#f3e0b8"/>
+</svg>

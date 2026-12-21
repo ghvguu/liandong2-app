@@ -1,0 +1,30 @@
+{
+  "name": "liandong-civil-war-app",
+  "version": "15.2.0",
+  "private": true,
+  "description": "联东内战 Z27—Z31 · 校园战争沙盘 —— 手机 App 外壳（Capacitor 8，游戏本体仍是 www/index.html 单文件）",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "patch": "node tools/patch-mobile.mjs",
+    "assets": "capacitor-assets generate --iconBackgroundColor '#0f151c' --iconBackgroundColorDark '#0f151c' --splashBackgroundColor '#0a0e13' --splashBackgroundColorDark '#0a0e13'",
+    "sync": "cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios",
+    "run:android": "cap run android",
+    "serve:pwa": "npx --yes serve www -l 5173"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "@capacitor/splash-screen": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.0.0"
+  }
+}
